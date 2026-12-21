@@ -1,0 +1,317 @@
+{
+  "brand": "ORIZEON",
+  "domain": "https://orizeon.fr",
+  "published": false,
+  "contactEmail": "orizeon@diaghunter.com",
+  "legal": {
+    "company": "DIAG HUNTER",
+    "form": "SAS",
+    "capital": "1 000 €",
+    "siren": "911 508 315 / 911 508 315 00015",
+    "rcs": "911 508 315 RCS Paris",
+    "seat": "149 avenue du Maine, 75014 Paris, France",
+    "vat": "FR91911508315",
+    "nda": "11756674175 (attribué le 20 février 2023)",
+    "dreets": "préfet de la région Île-de-France (DRIEETS)",
+    "director": "Sylvain Poully",
+    "mediator": "",
+    "host": "Vercel Inc.",
+    "hostAddress": "440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis",
+    "hostPhone": "+1 559 288 7060 (contact publié par Vercel)",
+    "privacyEmail": "orizeon@diaghunter.com",
+    "vatMode": "unknown",
+    "retentionProspects": "12 mois (proposition à valider)",
+    "retentionApplications": "12 mois (proposition à valider)"
+  },
+  "coach": {
+    "name": "Martine Coudray",
+    "bio": "Coach en prise de parole et accompagnement des personnes timides, Martine Coudray anime la journée consacrée à l’aisance orale, la confiance et la communication devant un public.",
+    "photo": ""
+  },
+  "testimonials": [],
+  "references": [
+    "Biogoujard (Paris 17e)",
+    "CDC Habitat",
+    "Compétences & Métiers",
+    "N2A Formation",
+    "Sarigny Environnement Groupe",
+    "Envirotech"
+  ],
+  "sessions": [
+    {
+      "id": "jan-inter-22-25-26",
+      "course": "formateur-occasionnel",
+      "date": "2027-01-22",
+      "label": "Vendredi 22, lundi 25 et mardi 26 janvier 2027",
+      "format": "Présentiel ou visio selon les inscriptions",
+      "capacity": 8,
+      "active": false
+    }
+  ],
+  "courses": [
+    {
+      "slug": "formateur-occasionnel",
+      "name": "Devenir formateur occasionnel",
+      "days": 2,
+      "price": 690,
+      "kind": "parcours",
+      "public": "Experts métier, salariés, intervenants débutants et indépendants.",
+      "intro": "Transformez votre expertise en séances structurées, compréhensibles et engageantes.",
+      "objectives": [
+        "Définir un objectif observable et structurer une séquence",
+        "Animer une explication adaptée au niveau du groupe",
+        "Utiliser des exemples, des questions et des exercices",
+        "Évaluer les acquis et ajuster son intervention"
+      ],
+      "program": [
+        "Analyser les besoins, les profils et les objectifs",
+        "Concevoir un déroulé et un support efficace",
+        "Animer, questionner et gérer les interactions",
+        "Micro-formation, retour individualisé et deuxième essai"
+      ]
+    },
+    {
+      "slug": "formateur-presentiel-distanciel",
+      "name": "Formation de formateur : présentiel et visio",
+      "days": 3,
+      "price": 990,
+      "kind": "parcours",
+      "public": "Formateurs débutants, occasionnels ou expérimentés souhaitant consolider les deux modalités.",
+      "intro": "Construisez une pédagogie active et adaptez vos interventions en salle comme à distance.",
+      "objectives": [
+        "Structurer les séquences et leurs évaluations",
+        "Vulgariser des savoirs complexes sans les dénaturer",
+        "Maintenir l'attention et gérer les situations difficiles",
+        "Adapter les activités à la classe virtuelle"
+      ],
+      "program": [
+        "Apprentissage adulte, objectifs et progression",
+        "Vulgarisation, animation et gestion de groupe",
+        "Classe virtuelle : scénarisation, outils, engagement et accessibilité",
+        "Mises en situation en salle et à distance, observation et plan d'action"
+      ]
+    },
+    {
+      "slug": "formateur-diagnostic-immobilier",
+      "name": "Former dans le diagnostic immobilier",
+      "days": 3,
+      "price": 1190,
+      "kind": "parcours",
+      "public": "Diagnostiqueurs qui transmettent leurs compétences, formateurs et responsables pédagogiques.",
+      "intro": "Apprenez à enseigner les connaissances réglementaires et techniques de votre métier sans transformer une formation en lecture de textes.",
+      "objectives": [
+        "Rendre accessibles des notions techniques et réglementaires",
+        "Créer des cas pratiques et des démonstrations pédagogiques",
+        "Déceler les incompréhensions et vérifier le transfert en situation",
+        "Préparer une séquence adaptée au niveau initial"
+      ],
+      "program": [
+        "Identifier les prérequis, difficultés et erreurs fréquentes",
+        "Transformer une norme ou une procédure en progression pédagogique",
+        "Concevoir des exercices, cas pratiques et grilles d'évaluation",
+        "Animer une séquence métier et recevoir un retour argumenté"
+      ]
+    },
+    {
+      "slug": "formateur-metiers-techniques",
+      "name": "Former dans les métiers techniques",
+      "days": 3,
+      "price": 1190,
+      "kind": "parcours",
+      "public": "Techniciens, artisans, experts BTP, industrie, maintenance, prévention et sécurité.",
+      "intro": "Apprenez à montrer un geste, expliquer une procédure et faire pratiquer en sécurité.",
+      "objectives": [
+        "Décomposer une compétence ou un geste en étapes",
+        "Privilégier les démonstrations et exercices contextualisés",
+        "Donner un retour utile et objectiver les acquis",
+        "Adapter la transmission aux publics hétérogènes"
+      ],
+      "program": [
+        "Pédagogie des gestes et situations de travail",
+        "Exemples, démonstrations et entraînement guidé",
+        "Consignes, prévention des risques et vérification de compréhension",
+        "Simulation d'une séquence et bilan individuel"
+      ]
+    },
+    {
+      "slug": "parcours-complet-formateur",
+      "name": "Parcours complet de formateur",
+      "days": 5,
+      "price": 1690,
+      "kind": "parcours",
+      "public": "Professionnels souhaitant concevoir, animer et améliorer des formations de façon autonome.",
+      "intro": "Un parcours approfondi de conception pédagogique, animation, évaluation et amélioration continue.",
+      "objectives": [
+        "Construire une action de formation de bout en bout",
+        "Créer supports et activités adaptés au public",
+        "Animer en présentiel et classe virtuelle",
+        "Évaluer les acquis, recueillir les retours et améliorer"
+      ],
+      "program": [
+        "Analyse du besoin et rédaction des objectifs",
+        "Scénarisation, ressources et évaluations",
+        "Animation, groupe et situations complexes",
+        "Classe virtuelle, accessibilité et suivi",
+        "Maîtrise démontrée par deux animations et plan de progression"
+      ]
+    },
+    {
+      "slug": "perfectionnement-formateur",
+      "name": "Perfectionnement du formateur expérimenté",
+      "days": 2,
+      "price": 790,
+      "kind": "parcours",
+      "public": "Formateurs en activité disposant déjà de supports et d'expérience d'animation.",
+      "intro": "Analysez vos pratiques, identifiez vos angles morts et améliorez l'efficacité de votre pédagogie.",
+      "objectives": [
+        "Analyser une séquence réelle",
+        "Diversifier les méthodes actives",
+        "Gérer les difficultés et mesurer les acquis",
+        "Définir un plan d'amélioration"
+      ],
+      "program": [
+        "Diagnostic de pratique et analyse des supports",
+        "Méthodes actives, différenciation et feedback",
+        "Mises en situation et seconde animation",
+        "Plan de progression sur 30 jours"
+      ]
+    },
+    {
+      "slug": "decouverte-formateur",
+      "name": "Découvrir le métier de formateur",
+      "days": 0.5,
+      "price": 149,
+      "kind": "atelier",
+      "public": "Professionnels envisageant de transmettre leur savoir.",
+      "intro": "Comprendre le rôle du formateur et ses premières responsabilités.",
+      "objectives": [
+        "Identifier le rôle du formateur",
+        "Distinguer expertise et pédagogie",
+        "Préparer une première mini-séquence"
+      ],
+      "program": [
+        "Posture, objectifs et rôle",
+        "Exercice de reformulation",
+        "Plan de démarrage"
+      ]
+    },
+    {
+      "slug": "vulgarisation",
+      "name": "Expliquer simplement des notions complexes",
+      "days": 1,
+      "price": 290,
+      "kind": "atelier",
+      "public": "Experts, techniciens et formateurs.",
+      "intro": "Simplifier sans perdre la précision technique.",
+      "objectives": [
+        "Repérer le jargon inutile",
+        "Construire une analogie et en montrer les limites",
+        "Vérifier la compréhension"
+      ],
+      "program": [
+        "Diagnostic des obstacles",
+        "Analogies et exemples",
+        "Mise en pratique"
+      ]
+    },
+    {
+      "slug": "attention-groupe",
+      "name": "Captiver et maintenir l'attention d'un groupe",
+      "days": 1,
+      "price": 290,
+      "kind": "atelier",
+      "public": "Formateurs et animateurs.",
+      "intro": "Varier les activités et engager activement les apprenants.",
+      "objectives": [
+        "Repérer les signes de décrochage",
+        "Varier les modalités",
+        "Faire participer sans mettre en difficulté"
+      ],
+      "program": [
+        "Attention et rythme",
+        "Techniques d'animation",
+        "Séquence test"
+      ]
+    },
+    {
+      "slug": "situations-difficiles",
+      "name": "Gérer les situations difficiles en formation",
+      "days": 1,
+      "price": 290,
+      "kind": "atelier",
+      "public": "Formateurs et responsables pédagogiques.",
+      "intro": "Adopter une posture calme et constructive face aux tensions.",
+      "objectives": [
+        "Écouter et reformuler",
+        "Cadrer les échanges",
+        "Adapter les réponses"
+      ],
+      "program": [
+        "Situations typiques",
+        "Outils de communication",
+        "Jeux de rôle"
+      ]
+    },
+    {
+      "slug": "formation-visio",
+      "name": "Réussir ses formations en visioconférence",
+      "days": 1,
+      "price": 350,
+      "kind": "atelier",
+      "public": "Formateurs occasionnels et expérimentés.",
+      "intro": "Concevoir une classe virtuelle qui engage réellement.",
+      "objectives": [
+        "Scénariser à distance",
+        "Favoriser les interactions",
+        "Prévoir des solutions accessibles"
+      ],
+      "program": [
+        "Préparation et outils",
+        "Animation et participation",
+        "Évaluation à distance"
+      ]
+    },
+    {
+      "slug": "supports-pedagogiques",
+      "name": "Concevoir des supports pédagogiques efficaces",
+      "days": 1,
+      "price": 350,
+      "kind": "atelier",
+      "public": "Formateurs, concepteurs et responsables.",
+      "intro": "Construire des supports lisibles qui facilitent l'apprentissage.",
+      "objectives": [
+        "Hiérarchiser l'information",
+        "Concevoir des supports accessibles",
+        "Créer des activités cohérentes"
+      ],
+      "program": [
+        "Objectifs et architecture",
+        "Exemples et visuels",
+        "Relecture et test"
+      ]
+    },
+    {
+      "slug": "ia-formation",
+      "name": "Utiliser l’intelligence artificielle dans ses formations",
+      "days": 1,
+      "price": 390,
+      "kind": "atelier",
+      "public": "Formateurs et ingénieurs pédagogiques.",
+      "intro": "Utiliser l'IA comme outil de préparation, sans abandonner la vérification humaine.",
+      "objectives": [
+        "Formuler des consignes utiles",
+        "Vérifier et adapter les productions",
+        "Protéger les données et droits"
+      ],
+      "program": [
+        "Cas d'usage et limites",
+        "Conception de supports et exercices",
+        "Validation et bonnes pratiques"
+      ]
+    }
+  ],
+  "founder": {
+    "name": "Sylvain Poully",
+    "photo": ""
+  }
+}
