@@ -1,4 +1,51 @@
 'use strict';
+
+// Vercel Web Analytics (HTML statique) : choix facultatif et révocable.
+(function(){
+ const key='orizeon.analyticsConsent.v1',maxAge=180*24*60*60*1000;
+ let choice=null,loaded=false;
+ try{
+  const saved=JSON.parse(localStorage.getItem(key)||'null');
+  if(saved&&['yes','no'].includes(saved.value)&&Number.isFinite(saved.date)&&saved.date<=Date.now()&&Date.now()-saved.date<maxAge)choice=saved.value;
+ }catch{}
+ function start(){
+  if(loaded||choice!=='yes')return;
+  loaded=true;
+  window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};
+  window.va('beforeSend',function(event){
+   if(choice!=='yes')return null;
+   try{const url=new URL(event.url);url.search='';url.hash='';return {...event,url:url.toString()};}catch{return null;}
+  });
+  const script=document.createElement('script');
+  script.defer=true;script.src='/_vercel/insights/script.js';
+  document.head.appendChild(script);
+ }
+ const panel=document.createElement('section');
+ panel.className='analytics-choice';panel.hidden=true;
+ panel.setAttribute('aria-label','Préférences de mesure d’audience');
+ panel.innerHTML='<div><strong>Mesure d’audience facultative</strong><p>Avec votre accord, Vercel Web Analytics nous aide à améliorer ORIZEON sans cookies publicitaires. <a href="/cookies/">En savoir plus</a>.</p></div><div class="analytics-actions"><button type="button" data-choice="yes">Accepter</button><button type="button" data-choice="no">Refuser</button></div>';
+ document.body.appendChild(panel);
+ const settings=document.createElement('button');
+ settings.type='button';settings.className='analytics-settings';settings.textContent='Préférences de confidentialité';
+ const footer=document.querySelector('.footer .wrap > div:last-child');
+ (footer||document.body).appendChild(settings);
+ function open(){panel.hidden=false;panel.querySelector('button').focus();}
+ settings.addEventListener('click',open);
+ document.querySelectorAll('[data-analytics-settings]').forEach(button=>button.addEventListener('click',open));
+ panel.querySelectorAll('button[data-choice]').forEach(button=>button.addEventListener('click',()=>{
+  choice=button.dataset.choice;
+  try{localStorage.setItem(key,JSON.stringify({value:choice,date:Date.now()}));}catch{}
+  panel.hidden=true;settings.focus();
+  if(choice==='yes')start();else if(loaded)location.reload();
+ }));
+ if(choice==='yes')start();else if(choice===null)panel.hidden=false;
+ window.addEventListener('storage',event=>{
+  if(event.key!==key&&event.key!==null)return;
+  // Synchroniser le retrait dans les autres onglets.
+  if(loaded){choice=null;location.reload();}
+ });
+})();
+
 const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');
 menu?.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
 const params=new URLSearchParams(location.search);
