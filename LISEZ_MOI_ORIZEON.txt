@@ -1,0 +1,9 @@
+ORIZEON — mise à jour groupée
+1. GitHub Desktop : Fetch origin puis Pull origin si proposé.
+2. Vérifier que le dépôt est jwdprod-del/orizeon, branche main.
+3. Copier ORIZEON_Mise_a_jour.py à la racine (à côté de build.py et config.json).
+4. Ouvrir PowerShell dans ce dossier, lancer : python ORIZEON_Mise_a_jour.py
+5. Le script construit et contrôle une copie temporaire avant de modifier le dépôt. Une sauvegarde des fichiers remplacés est créée à côté du dépôt.
+6. Retirer le script téléchargé du dépôt avant le commit. Dans GitHub Desktop, vérifier Changes, puis Commit to main et Push origin.
+7. Vérifier le déploiement Vercel et tester accueil, coaching, catalogue, formulaires et consentement Analytics.
+Les tarifs et dates actuels restent inchangés. Les nouveaux formats sont présentés comme propositions sur devis. L'ancien chemin de coaching est conservé pour éviter les liens cassés. L'indexation reste dans son état initial.
