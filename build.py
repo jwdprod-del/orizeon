@@ -116,3 +116,8 @@ if live:
 (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+site+p+'</loc></url>' for p,i in pages if i)+'</urlset>')
 (out/'llms.txt').write_text('# ORIZEON\n\n> Centre de formation de formateurs, marque commerciale de DIAG HUNTER.\n\n'+'\n'.join(f'- [{p}]({site+p})' for p,i in pages if i))
 print(len(pages),'pages générées')
+
+# ORIZEON_COACHING_V3
+from orizeon_coaching_fix import fix as _fix_coaching
+from pathlib import Path as _FixPath
+_fix_coaching(_FixPath(__file__).resolve().parent)
