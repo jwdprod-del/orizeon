@@ -7,9 +7,9 @@ if live:
     if missing or not cfg['contactEmail'] or L['vatMode']=='unknown' or not cfg['coach']['name']:raise SystemExit('Publication bloquée : informations à compléter : '+', '.join(missing))
 E=html.escape
 def money(n):return f'{n:,.0f}'.replace(',',' ')+' €'
-def total(c):return c['days']+1
+def total(c):return sum(c['hoursSplit'])/7 if 'hoursSplit' in c else c['days']+1
 def hours(c):return f'{total(c)*7:g} h'
-def daytext(c):return f'{c["days"]:g} j pédagogie + 1 j coaching'
+def daytext(c):return ' + '.join(f'{h:g} h {label}' for h,label in zip(c.get('hoursSplit',[c['days']*7,7,0]),['pédagogie','coaching collectif','coaching individuel']) if h)
 def href(s):return '/'+s.strip('/')+'/' if s.strip('/') else '/'
 def link(path,label,cls='inline-link'):return f'<a class="{cls}" href="{path}">{label}</a>'
 def heading(k,t,p=''):return f'<div class="heading"><div class="eyebrow">{k}</div><h2>{t}</h2><p class="muted">{p}</p></div>'
@@ -121,3 +121,8 @@ print(len(pages),'pages générées')
 from orizeon_coaching_fix import fix as _fix_coaching
 from pathlib import Path as _FixPath
 _fix_coaching(_FixPath(__file__).resolve().parent)
+
+
+# ORIZEON : catalogue détaillé et programmes synchronisés
+from orizeon_programmes import apply as _apply_programmes
+_apply_programmes(root)
