@@ -52,7 +52,7 @@
     {
       "slug": "formateur-occasionnel",
       "name": "Devenir formateur occasionnel",
-      "days": 2.0,
+      "days": 2,
       "price": 890,
       "kind": "parcours",
       "public": "Experts métier, salariés, intervenants débutants et indépendants.",
@@ -138,7 +138,7 @@
     {
       "slug": "formateur-presentiel-distanciel",
       "name": "Formation de formateur : présentiel et visio",
-      "days": 3.0,
+      "days": 3,
       "price": 990,
       "kind": "parcours",
       "public": "Formateurs débutants, occasionnels ou expérimentés souhaitant consolider les deux modalités.",
@@ -232,7 +232,7 @@
     {
       "slug": "formateur-diagnostic-immobilier",
       "name": "Former dans le diagnostic immobilier",
-      "days": 3.0,
+      "days": 3,
       "price": 1390,
       "kind": "parcours",
       "public": "Diagnostiqueurs qui transmettent leurs compétences, formateurs et responsables pédagogiques.",
@@ -318,7 +318,7 @@
     {
       "slug": "formateur-metiers-techniques",
       "name": "Former dans les métiers techniques",
-      "days": 3.0,
+      "days": 3,
       "price": 1390,
       "kind": "parcours",
       "public": "Techniciens, artisans, experts BTP, industrie, maintenance, prévention et sécurité.",
@@ -404,7 +404,7 @@
     {
       "slug": "parcours-complet-formateur",
       "name": "Formation initiale de formateur professionnel",
-      "days": 5.0,
+      "days": 5,
       "price": 1990,
       "kind": "parcours",
       "public": "Professionnels souhaitant concevoir, animer et améliorer des formations de façon autonome.",
@@ -522,7 +522,7 @@
     {
       "slug": "perfectionnement-formateur",
       "name": "Perfectionnement du formateur expérimenté",
-      "days": 2.0,
+      "days": 2,
       "price": 990,
       "kind": "parcours",
       "public": "Formateurs en activité disposant déjà de supports et d'expérience d'animation.",
@@ -662,7 +662,7 @@
     {
       "slug": "vulgarisation",
       "name": "Expliquer simplement des notions complexes",
-      "days": 1.0,
+      "days": 1,
       "price": 290,
       "kind": "atelier",
       "public": "Experts, techniciens et formateurs.",
@@ -716,7 +716,7 @@
     {
       "slug": "attention-groupe",
       "name": "Captiver et maintenir l'attention d'un groupe",
-      "days": 1.0,
+      "days": 1,
       "price": 290,
       "kind": "atelier",
       "public": "Formateurs et animateurs.",
@@ -770,7 +770,7 @@
     {
       "slug": "situations-difficiles",
       "name": "Gérer les situations difficiles en formation",
-      "days": 1.0,
+      "days": 1,
       "price": 290,
       "kind": "atelier",
       "public": "Formateurs et responsables pédagogiques.",
@@ -824,7 +824,7 @@
     {
       "slug": "formation-visio",
       "name": "Réussir ses formations en visioconférence",
-      "days": 1.0,
+      "days": 1,
       "price": 350,
       "kind": "atelier",
       "public": "Formateurs occasionnels et expérimentés.",
@@ -878,7 +878,7 @@
     {
       "slug": "supports-pedagogiques",
       "name": "Concevoir des supports pédagogiques efficaces",
-      "days": 1.0,
+      "days": 1,
       "price": 350,
       "kind": "atelier",
       "public": "Formateurs, concepteurs et responsables.",
@@ -932,7 +932,7 @@
     {
       "slug": "ia-formation",
       "name": "Utiliser l’intelligence artificielle dans ses formations",
-      "days": 1.0,
+      "days": 1,
       "price": 390,
       "kind": "atelier",
       "public": "Formateurs et ingénieurs pédagogiques.",
@@ -994,7 +994,7 @@
         "Adapter une séquence",
         "Évaluer un second essai"
       ],
-      "days": 1.0,
+      "days": 1,
       "hoursSplit": [
         7,
         0,
@@ -1049,7 +1049,7 @@
         "Animer et évaluer une mise en situation"
       ],
       "quote": true,
-      "days": 3.0,
+      "days": 3,
       "hoursSplit": [
         21,
         5,
@@ -1135,7 +1135,7 @@
         "Animer et évaluer une mise en situation"
       ],
       "quote": true,
-      "days": 3.0,
+      "days": 3,
       "hoursSplit": [
         21,
         5,
@@ -1221,7 +1221,7 @@
         "Animer et évaluer une mise en situation"
       ],
       "quote": true,
-      "days": 3.0,
+      "days": 3,
       "hoursSplit": [
         21,
         5,
@@ -1307,7 +1307,7 @@
         "Animer et évaluer une mise en situation"
       ],
       "quote": true,
-      "days": 3.0,
+      "days": 3,
       "hoursSplit": [
         21,
         5,
@@ -1393,7 +1393,7 @@
         "Animer et évaluer une mise en situation"
       ],
       "quote": true,
-      "days": 3.0,
+      "days": 3,
       "hoursSplit": [
         21,
         5,
@@ -1471,5 +1471,6 @@
   "founder": {
     "name": "Sylvain Poully",
     "photo": ""
-  }
+  },
+  "indexEditorial": true
 }

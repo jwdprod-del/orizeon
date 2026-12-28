@@ -1,7 +1,7 @@
 {
   "version": 2,
   "framework": null,
-  "buildCommand": "node -e \"console.log('ORIZEON: pages statiques prêtes')\"",
+  "buildCommand": "node indexation.mjs",
   "outputDirectory": "public",
   "cleanUrls": true,
   "trailingSlash": true,
