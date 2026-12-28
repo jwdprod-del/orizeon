@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,existsSync} from 'node:fs';
+import {readFileSync,writeFileSync,existsSync,readdirSync} from 'node:fs';
 import {resolve,join} from 'node:path';
 const root=resolve('public'),cfg=JSON.parse(readFileSync('config.json','utf8')),domain=cfg.domain;
 if(!cfg.indexEditorial||process.env.VERCEL_ENV!=='production'){console.log('Indexation éditoriale réservée à la production');process.exit(0)}
@@ -30,3 +30,6 @@ writeFileSync(sitemap,'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http
 writeFileSync(join(root,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+domain+'/sitemap.xml\n');
 writeFileSync(join(root,'llms.txt'),'# ORIZEON\n\nCatalogue public des formations et ressources pédagogiques.\n\n'+kept.map(u=>'- '+u).join('\n')+'\n');
 console.log(kept.length+' pages éditoriales ouvertes à l’indexation, formulaires et publication commerciale inchangés.');
+
+const related="<div><h3>Nos autres activités</h3><a href=\"https://diaghunter.com/fr/formation-diagnostiqueur\">Formation de diagnostiqueur immobilier</a><a href=\"https://diaghunter.fr/\">Diagnostic immobilier – vente et location</a><a href=\"https://xn--travaux-rnovation-entretien-joc.fr/\">Expertise Travaux – rénovation et devis</a></div>";
+function crosslinks(dir){for(const x of readdirSync(dir,{withFileTypes:true})){const p=join(dir,x.name);if(x.isDirectory())crosslinks(p);else if(x.name.endsWith('.html')){let s=readFileSync(p,'utf8');if(s.includes('</footer>')&&!s.includes('Nos autres activités')){s=s.replace('</footer>','<div class="wrap">'+related+'</div></footer>');writeFileSync(p,s)}}}}crosslinks(root);
