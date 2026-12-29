@@ -4,7 +4,7 @@ const root=resolve('public'),cfg=JSON.parse(readFileSync('config.json','utf8')),
 if(!cfg.indexEditorial||process.env.VERCEL_ENV!=='production'){console.log('Indexation éditoriale réservée à la production');process.exit(0)}
 const sitemap=join(root,'sitemap.xml'),xml=readFileSync(sitemap,'utf8');
 const candidate=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
-const allow=p=>p==='/'||p.startsWith('/formations/')||p.startsWith('/ressources/')||['/a-propos/','/centres-de-formation/','/coaching-professionnel/','/evaluation-pedagogique/','/contact/','/tarifs/','/calendrier/'].includes(p);
+const allow=p=>p==='/'||p.startsWith('/formations/')||p.startsWith('/ressources/')||p.startsWith('/outils/')||['/solutions/','/animateurs/','/bilan-de-competences/','/financements/','/catalogue/'].includes(p)||['/a-propos/','/centres-de-formation/','/coaching-professionnel/','/evaluation-pedagogique/','/contact/','/tarifs/','/calendrier/'].includes(p);
 const kept=[];
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 
@@ -33,3 +33,4 @@ console.log(kept.length+' pages éditoriales ouvertes à l’indexation, formula
 
 const related="<div><h3>Nos autres activités</h3><a href=\"https://diaghunter.com/fr/formation-diagnostiqueur\">Formation de diagnostiqueur immobilier</a><a href=\"https://diaghunter.fr/\">Diagnostic immobilier – vente et location</a><a href=\"https://xn--travaux-rnovation-entretien-joc.fr/\">Expertise Travaux – rénovation et devis</a></div>";
 function crosslinks(dir){for(const x of readdirSync(dir,{withFileTypes:true})){const p=join(dir,x.name);if(x.isDirectory())crosslinks(p);else if(x.name.endsWith('.html')){let s=readFileSync(p,'utf8');if(s.includes('</footer>')&&!s.includes('Nos autres activités')){s=s.replace('</footer>','<div class="wrap">'+related+'</div></footer>');writeFileSync(p,s)}}}}crosslinks(root);
+

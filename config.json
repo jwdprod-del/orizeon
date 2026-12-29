@@ -43,7 +43,7 @@
       "course": "formateur-occasionnel",
       "date": "2027-01-22",
       "label": "Vendredi 22, lundi 25 et mardi 26 janvier 2027",
-      "format": "Présentiel ou visio selon les inscriptions",
+      "format": "Présentiel",
       "capacity": 8,
       "active": false
     }
@@ -51,7 +51,7 @@
   "courses": [
     {
       "slug": "formateur-occasionnel",
-      "name": "Devenir formateur occasionnel",
+      "name": "Transmettre son expertise : devenir formateur interne",
       "days": 2,
       "price": 890,
       "kind": "parcours",
@@ -73,8 +73,8 @@
       ],
       "hoursSplit": [
         14,
-        5,
-        2
+        7.0,
+        1.25
       ],
       "modules": [
         {
@@ -120,29 +120,88 @@
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
-          "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
-          "hours": 5,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "key": "posture-1",
+          "title": "Me situer dans mon rôle de formateur",
+          "hours": 1,
+          "summary": "Représentation du rôle, motivations, appréhensions, baromètre de départ.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-2",
+          "title": "Identifier mes ressources et mon fonctionnement",
+          "hours": 1.5,
+          "summary": "Réussites, qualités, valeurs et conditions favorables à la transmission.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-3",
+          "title": "Comprendre mes réactions et mes freins",
+          "hours": 1.5,
+          "summary": "Situations déstabilisantes, émotions, pensées, automatismes et autres possibilités.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-4",
+          "title": "Construire ma posture de formateur",
+          "hours": 1.5,
+          "summary": "Relation professionnelle, expérimentation, limites et cadre.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-5",
+          "title": "Passer de la prise de conscience à l’action",
+          "hours": 1.5,
+          "summary": "Bilan, priorité, ressources, options et plan de progression.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Positionnement préalable et consolidation individuelle",
+          "hours": 1.25,
+          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
+          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 3560,
+      "postureProgram": [
+        {
+          "title": "Me situer dans mon rôle de formateur",
+          "hours": 1,
+          "summary": "Représentation du rôle, motivations, appréhensions, baromètre de départ."
+        },
+        {
+          "title": "Identifier mes ressources et mon fonctionnement",
+          "hours": 1.5,
+          "summary": "Réussites, qualités, valeurs et conditions favorables à la transmission."
+        },
+        {
+          "title": "Comprendre mes réactions et mes freins",
+          "hours": 1.5,
+          "summary": "Situations déstabilisantes, émotions, pensées, automatismes et autres possibilités."
+        },
+        {
+          "title": "Construire ma posture de formateur",
+          "hours": 1.5,
+          "summary": "Relation professionnelle, expérimentation, limites et cadre."
+        },
+        {
+          "title": "Passer de la prise de conscience à l’action",
+          "hours": 1.5,
+          "summary": "Bilan, priorité, ressources, options et plan de progression."
+        }
+      ],
+      "postureHours": 7.0,
+      "sessionHours": 21.0
     },
     {
       "slug": "formateur-presentiel-distanciel",
-      "name": "Formation de formateur : présentiel et visio",
+      "name": "Concevoir et animer une formation",
       "days": 3,
       "price": 990,
       "kind": "parcours",
       "public": "Formateurs débutants, occasionnels ou expérimentés souhaitant consolider les deux modalités.",
-      "intro": "Construisez une pédagogie active et adaptez vos interventions en salle comme à distance.",
+      "intro": "Concevez une progression complète, animez des séquences actives et adaptez vos méthodes d’enseignement à différents contextes ; formation suivie en salle.",
       "objectives": [
         "Structurer les séquences et leurs évaluations",
         "Vulgariser des savoirs complexes sans les dénaturer",
@@ -160,8 +219,8 @@
       ],
       "hoursSplit": [
         21,
-        5,
-        2
+        7.0,
+        1.25
       ],
       "modules": [
         {
@@ -214,20 +273,79 @@
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
-          "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
-          "hours": 5,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "key": "posture-1",
+          "title": "Construire mon identité de formateur",
+          "hours": 1,
+          "summary": "De l’expert au formateur, attentes, intention professionnelle.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-2",
+          "title": "Identifier mes ressources et mes moteurs professionnels",
+          "hours": 1.5,
+          "summary": "Forces, valeurs, fonctionnement et conditions de réussite.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-3",
+          "title": "Comprendre mon rapport à la transmission et à la relation pédagogique",
+          "hours": 1.5,
+          "summary": "Rapport au savoir, attentes, modes relationnels.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-4",
+          "title": "Développer une posture professionnelle adaptée",
+          "hours": 1.5,
+          "summary": "Expérimenter, se positionner et poser un cadre.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-5",
+          "title": "Faire évoluer ma pratique et construire ma feuille de route",
+          "hours": 1.5,
+          "summary": "Évolutions, vigilances, options et actions.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Positionnement préalable et consolidation individuelle",
+          "hours": 1.25,
+          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
+          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 3960,
+      "postureProgram": [
+        {
+          "title": "Construire mon identité de formateur",
+          "hours": 1,
+          "summary": "De l’expert au formateur, attentes, intention professionnelle."
+        },
+        {
+          "title": "Identifier mes ressources et mes moteurs professionnels",
+          "hours": 1.5,
+          "summary": "Forces, valeurs, fonctionnement et conditions de réussite."
+        },
+        {
+          "title": "Comprendre mon rapport à la transmission et à la relation pédagogique",
+          "hours": 1.5,
+          "summary": "Rapport au savoir, attentes, modes relationnels."
+        },
+        {
+          "title": "Développer une posture professionnelle adaptée",
+          "hours": 1.5,
+          "summary": "Expérimenter, se positionner et poser un cadre."
+        },
+        {
+          "title": "Faire évoluer ma pratique et construire ma feuille de route",
+          "hours": 1.5,
+          "summary": "Évolutions, vigilances, options et actions."
+        }
+      ],
+      "postureHours": 7.0,
+      "sessionHours": 28.0
     },
     {
       "slug": "formateur-diagnostic-immobilier",
@@ -301,19 +419,21 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 5,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
+          "title": "Entretien individuel : accompagner le transfert",
           "hours": 2,
           "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
           "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 5560
     },
     {
       "slug": "formateur-metiers-techniques",
@@ -387,23 +507,25 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 5,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
+          "title": "Entretien individuel : accompagner le transfert",
           "hours": 2,
           "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
           "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 5560
     },
     {
       "slug": "parcours-complet-formateur",
-      "name": "Formation initiale de formateur professionnel",
+      "name": "Développer son expertise de formateur – parcours complet",
       "days": 5,
       "price": 1990,
       "kind": "parcours",
@@ -429,8 +551,8 @@
       ],
       "hoursSplit": [
         35,
-        7,
-        3
+        10.0,
+        1.25
       ],
       "modules": [
         {
@@ -504,24 +626,95 @@
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
-          "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
-          "hours": 7,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "key": "posture-1",
+          "title": "Construire ma vision et mon identité de formateur",
+          "hours": 1.5,
+          "summary": "Parcours, transmission, vision du métier et identité souhaitée.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-2",
+          "title": "Identifier mes ressources, valeurs et moteurs professionnels",
+          "hours": 1.5,
+          "summary": "Ressources, valeurs, fonctionnement et réussite.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-3",
+          "title": "Comprendre mon fonctionnement dans la relation aux apprenants",
+          "hours": 1.5,
+          "summary": "Attentes, différences et mécanismes relationnels.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-4",
+          "title": "Comprendre et gérer mes réactions professionnelles",
+          "hours": 1.5,
+          "summary": "Situations déstabilisantes, réactions, options.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-5",
+          "title": "Adapter ma posture aux différentes situations de formation",
+          "hours": 2,
+          "summary": "Mises en situation, limites et débriefing.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-6",
+          "title": "Faire évoluer ma pratique et construire ma feuille de route",
+          "hours": 2,
+          "summary": "Mesurer, prioriser, explorer les options et planifier.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
-          "hours": 3,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Positionnement préalable et consolidation individuelle",
+          "hours": 1.25,
+          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
+          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 7960,
+      "postureProgram": [
+        {
+          "title": "Construire ma vision et mon identité de formateur",
+          "hours": 1.5,
+          "summary": "Parcours, transmission, vision du métier et identité souhaitée."
+        },
+        {
+          "title": "Identifier mes ressources, valeurs et moteurs professionnels",
+          "hours": 1.5,
+          "summary": "Ressources, valeurs, fonctionnement et réussite."
+        },
+        {
+          "title": "Comprendre mon fonctionnement dans la relation aux apprenants",
+          "hours": 1.5,
+          "summary": "Attentes, différences et mécanismes relationnels."
+        },
+        {
+          "title": "Comprendre et gérer mes réactions professionnelles",
+          "hours": 1.5,
+          "summary": "Situations déstabilisantes, réactions, options."
+        },
+        {
+          "title": "Adapter ma posture aux différentes situations de formation",
+          "hours": 2,
+          "summary": "Mises en situation, limites et débriefing."
+        },
+        {
+          "title": "Faire évoluer ma pratique et construire ma feuille de route",
+          "hours": 2,
+          "summary": "Mesurer, prioriser, explorer les options et planifier."
+        }
+      ],
+      "postureHours": 10.0,
+      "sessionHours": 45.0
     },
     {
       "slug": "perfectionnement-formateur",
-      "name": "Perfectionnement du formateur expérimenté",
+      "name": "Perfectionner ses pratiques et sa posture de formateur",
       "days": 2,
       "price": 990,
       "kind": "parcours",
@@ -543,8 +736,8 @@
       ],
       "hoursSplit": [
         14,
-        5,
-        2
+        7.0,
+        1.25
       ],
       "modules": [
         {
@@ -590,20 +783,79 @@
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
-          "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
-          "hours": 5,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "key": "posture-1",
+          "title": "Faire le bilan de ma pratique de formateur",
+          "hours": 1,
+          "summary": "Parcours, réussites, difficultés et positionnement.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-2",
+          "title": "Identifier mes points d’appui et mes axes d’évolution",
+          "hours": 1.5,
+          "summary": "Points forts, singularité, valeurs et axes de travail.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-3",
+          "title": "Comprendre mes automatismes et réactions professionnelles",
+          "hours": 1.5,
+          "summary": "Analyser une situation, déclencheurs, bénéfices et limites.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-4",
+          "title": "Ajuster ma posture face aux situations rencontrées",
+          "hours": 1.5,
+          "summary": "Réponses possibles, mises en situation et positionnement.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-5",
+          "title": "Faire évoluer ma pratique et ancrer mes progrès",
+          "hours": 1.5,
+          "summary": "Bilan, priorités, options GROW et plan de progression.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Positionnement préalable et consolidation individuelle",
+          "hours": 1.25,
+          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
+          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 3960,
+      "postureProgram": [
+        {
+          "title": "Faire le bilan de ma pratique de formateur",
+          "hours": 1,
+          "summary": "Parcours, réussites, difficultés et positionnement."
+        },
+        {
+          "title": "Identifier mes points d’appui et mes axes d’évolution",
+          "hours": 1.5,
+          "summary": "Points forts, singularité, valeurs et axes de travail."
+        },
+        {
+          "title": "Comprendre mes automatismes et réactions professionnelles",
+          "hours": 1.5,
+          "summary": "Analyser une situation, déclencheurs, bénéfices et limites."
+        },
+        {
+          "title": "Ajuster ma posture face aux situations rencontrées",
+          "hours": 1.5,
+          "summary": "Réponses possibles, mises en situation et positionnement."
+        },
+        {
+          "title": "Faire évoluer ma pratique et ancrer mes progrès",
+          "hours": 1.5,
+          "summary": "Bilan, priorités, options GROW et plan de progression."
+        }
+      ],
+      "postureHours": 7.0,
+      "sessionHours": 21.0
     },
     {
       "slug": "decouverte-formateur",
@@ -652,16 +904,18 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 7,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 1190
     },
     {
       "slug": "vulgarisation",
-      "name": "Expliquer simplement des notions complexes",
+      "name": "Rendre ses explications claires et accessibles",
       "days": 1,
       "price": 290,
       "kind": "atelier",
@@ -706,16 +960,18 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 7,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 1190
     },
     {
       "slug": "attention-groupe",
-      "name": "Captiver et maintenir l'attention d'un groupe",
+      "name": "Dynamiser et faire participer un groupe",
       "days": 1,
       "price": 290,
       "kind": "atelier",
@@ -760,16 +1016,18 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 7,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 1190
     },
     {
       "slug": "situations-difficiles",
-      "name": "Gérer les situations difficiles en formation",
+      "name": "Faire face aux situations difficiles en formation",
       "days": 1,
       "price": 290,
       "kind": "atelier",
@@ -787,8 +1045,8 @@
       ],
       "hoursSplit": [
         7,
-        7,
-        0
+        7.5,
+        1.25
       ],
       "modules": [
         {
@@ -813,22 +1071,88 @@
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
-          "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
-          "hours": 7,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "key": "posture-1",
+          "title": "Identifier les situations qui me déstabilisent",
+          "hours": 1,
+          "summary": "Identifier et prioriser les situations sensibles.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-2",
+          "title": "Comprendre mes réactions face aux tensions",
+          "hours": 1.5,
+          "summary": "Observer mes réactions, comprendre les mécanismes et conséquences.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-3",
+          "title": "Prendre du recul et mobiliser mes ressources",
+          "hours": 1.5,
+          "summary": "Distinguer faits et interprétations, ressources et réponses possibles.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-4",
+          "title": "Atelier coanimé : analyser et expérimenter la relation",
+          "hours": 2,
+          "summary": "Jeu de rôle, débriefing pédagogique et posture, deuxième expérimentation.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "posture-5",
+          "title": "Construire mes réponses et mon plan de progression",
+          "hours": 1.5,
+          "summary": "Évolution, priorité et actions concrètes.",
+          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+        },
+        {
+          "key": "individuel",
+          "title": "Positionnement préalable et consolidation individuelle",
+          "hours": 1.25,
+          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
+          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 1190,
+      "postureProgram": [
+        {
+          "title": "Identifier les situations qui me déstabilisent",
+          "hours": 1,
+          "summary": "Identifier et prioriser les situations sensibles."
+        },
+        {
+          "title": "Comprendre mes réactions face aux tensions",
+          "hours": 1.5,
+          "summary": "Observer mes réactions, comprendre les mécanismes et conséquences."
+        },
+        {
+          "title": "Prendre du recul et mobiliser mes ressources",
+          "hours": 1.5,
+          "summary": "Distinguer faits et interprétations, ressources et réponses possibles."
+        },
+        {
+          "title": "Atelier coanimé : analyser et expérimenter la relation",
+          "hours": 2,
+          "summary": "Jeu de rôle, débriefing pédagogique et posture, deuxième expérimentation."
+        },
+        {
+          "title": "Construire mes réponses et mon plan de progression",
+          "hours": 1.5,
+          "summary": "Évolution, priorité et actions concrètes."
+        }
+      ],
+      "postureHours": 7.5,
+      "sessionHours": 14.5
     },
     {
       "slug": "formation-visio",
-      "name": "Réussir ses formations en visioconférence",
+      "name": "Animer efficacement une formation à distance",
       "days": 1,
       "price": 350,
       "kind": "atelier",
       "public": "Formateurs occasionnels et expérimentés.",
-      "intro": "Concevoir une classe virtuelle qui engage réellement.",
+      "intro": "Apprenez en salle à concevoir et simuler une classe virtuelle efficace ; cette formation n’est pas dispensée à distance.",
       "objectives": [
         "Scénariser à distance",
         "Favoriser les interactions",
@@ -868,12 +1192,14 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 7,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 1400
     },
     {
       "slug": "supports-pedagogiques",
@@ -922,12 +1248,14 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 7,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 1400
     },
     {
       "slug": "ia-formation",
@@ -976,19 +1304,21 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 7,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 1560
     },
     {
       "slug": "remediation-pedagogique",
-      "name": "Remédiation pédagogique ciblée",
+      "name": "Analyser et améliorer ses pratiques : remédiation ciblée",
       "kind": "parcours",
       "public": "Formateurs en activité souhaitant résoudre une difficulté précise.",
-      "intro": "Identifier un écart pédagogique, tester une solution et consolider le changement.",
+      "intro": "La remédiation est une reprise ciblée : observer une difficulté réelle, corriger une séquence, tester une solution et consolider le changement.",
       "objectives": [
         "Analyser un écart observable",
         "Adapter une séquence",
@@ -1030,12 +1360,14 @@
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
+          "title": "Entretien individuel : accompagner le transfert",
           "hours": 2,
           "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
           "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 2360
     },
     {
       "slug": "formateur-btp",
@@ -1048,7 +1380,6 @@
         "Concevoir un cas métier et des critères de réussite",
         "Animer et évaluer une mise en situation"
       ],
-      "quote": true,
       "days": 3,
       "hoursSplit": [
         21,
@@ -1109,19 +1440,21 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 5,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
+          "title": "Entretien individuel : accompagner le transfert",
           "hours": 2,
           "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
           "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 5560
     },
     {
       "slug": "formateur-industrie",
@@ -1134,7 +1467,6 @@
         "Concevoir un cas métier et des critères de réussite",
         "Animer et évaluer une mise en situation"
       ],
-      "quote": true,
       "days": 3,
       "hoursSplit": [
         21,
@@ -1195,19 +1527,21 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 5,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
+          "title": "Entretien individuel : accompagner le transfert",
           "hours": 2,
           "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
           "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 5560
     },
     {
       "slug": "formateur-prevention",
@@ -1220,7 +1554,6 @@
         "Concevoir un cas métier et des critères de réussite",
         "Animer et évaluer une mise en situation"
       ],
-      "quote": true,
       "days": 3,
       "hoursSplit": [
         21,
@@ -1281,19 +1614,21 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 5,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
+          "title": "Entretien individuel : accompagner le transfert",
           "hours": 2,
           "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
           "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 5560
     },
     {
       "slug": "formateur-immobilier",
@@ -1306,7 +1641,6 @@
         "Concevoir un cas métier et des critères de réussite",
         "Animer et évaluer une mise en situation"
       ],
-      "quote": true,
       "days": 3,
       "hoursSplit": [
         21,
@@ -1367,19 +1701,21 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 5,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
+          "title": "Entretien individuel : accompagner le transfert",
           "hours": 2,
           "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
           "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 5560
     },
     {
       "slug": "formateur-numerique",
@@ -1392,7 +1728,6 @@
         "Concevoir un cas métier et des critères de réussite",
         "Animer et évaluer une mise en situation"
       ],
-      "quote": true,
       "days": 3,
       "hoursSplit": [
         21,
@@ -1453,24 +1788,27 @@
         },
         {
           "key": "coaching",
-          "title": "Coaching collectif : objectifs et ressources",
+          "title": "Posture professionnelle collective : objectifs et ressources",
           "hours": 5,
           "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
           "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
         },
         {
           "key": "individuel",
-          "title": "Coaching individuel : accompagner le transfert",
+          "title": "Entretien individuel : accompagner le transfert",
           "hours": 2,
           "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
           "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
         }
-      ]
+      ],
+      "modality": "Présentiel",
+      "intraPrice": 5560
     }
   ],
   "founder": {
     "name": "Sylvain Poully",
     "photo": ""
   },
-  "indexEditorial": true
+  "indexEditorial": true,
+  "refonteVersion": "2027-v1"
 }
