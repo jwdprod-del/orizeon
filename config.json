@@ -14,14 +14,15 @@
     "nda": "11756674175 (attribué le 20 février 2023)",
     "dreets": "préfet de la région Île-de-France (DRIEETS)",
     "director": "Sylvain Poully",
-    "mediator": "CM2C — Centre de la médiation de la consommation de conciliateurs de justice, 49 rue de Ponthieu, 75008 Paris. Saisine après réclamation écrite préalable : https://www.cm2c.net/comment-nous-saisir.php ; tél. 01 89 47 00 14.",
+    "mediator": "CM2C — Centre de la médiation de la consommation des conciliateurs de justice, 49 rue de Ponthieu, 75008 Paris. https://www.cm2c.net/comment-nous-saisir.php",
     "host": "Vercel Inc.",
     "hostAddress": "440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis",
     "hostPhone": "+1 559 288 7060 (contact publié par Vercel)",
     "privacyEmail": "orizeon@diaghunter.com",
     "vatMode": "exempt",
-    "retentionProspects": "12 mois (proposition à valider)",
-    "retentionApplications": "12 mois (proposition à valider)"
+    "retentionProspects": "12 mois",
+    "retentionApplications": "12 mois",
+    "mediatorConfirmed": true
   },
   "coach": {
     "name": "Martine Coudray",
@@ -74,7 +75,7 @@
       "hoursSplit": [
         14,
         7.0,
-        1.25
+        0.75
       ],
       "modules": [
         {
@@ -156,10 +157,10 @@
         },
         {
           "key": "individuel",
-          "title": "Positionnement préalable et consolidation individuelle",
-          "hours": 1.25,
-          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
-          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
@@ -192,7 +193,9 @@
         }
       ],
       "postureHours": 7.0,
-      "sessionHours": 21.0
+      "sessionHours": 21.0,
+      "displayDuration": "21 h",
+      "individualInterview": true
     },
     {
       "slug": "formateur-presentiel-distanciel",
@@ -220,7 +223,7 @@
       "hoursSplit": [
         21,
         7.0,
-        1.25
+        0.75
       ],
       "modules": [
         {
@@ -309,10 +312,10 @@
         },
         {
           "key": "individuel",
-          "title": "Positionnement préalable et consolidation individuelle",
-          "hours": 1.25,
-          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
-          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
@@ -345,7 +348,9 @@
         }
       ],
       "postureHours": 7.0,
-      "sessionHours": 28.0
+      "sessionHours": 28.0,
+      "displayDuration": "28 h",
+      "individualInterview": true
     },
     {
       "slug": "formateur-diagnostic-immobilier",
@@ -372,7 +377,7 @@
       "hoursSplit": [
         21,
         5,
-        2
+        0.75
       ],
       "modules": [
         {
@@ -426,14 +431,17 @@
         },
         {
           "key": "individuel",
-          "title": "Entretien individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 5560
+      "intraPrice": 5560,
+      "sessionHours": 26,
+      "displayDuration": "26 h",
+      "individualInterview": true
     },
     {
       "slug": "formateur-metiers-techniques",
@@ -460,7 +468,7 @@
       "hoursSplit": [
         21,
         5,
-        2
+        0.75
       ],
       "modules": [
         {
@@ -514,14 +522,17 @@
         },
         {
           "key": "individuel",
-          "title": "Entretien individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 5560
+      "intraPrice": 5560,
+      "sessionHours": 26,
+      "displayDuration": "26 h",
+      "individualInterview": true
     },
     {
       "slug": "parcours-complet-formateur",
@@ -552,7 +563,7 @@
       "hoursSplit": [
         35,
         10.0,
-        1.25
+        0.75
       ],
       "modules": [
         {
@@ -669,10 +680,10 @@
         },
         {
           "key": "individuel",
-          "title": "Positionnement préalable et consolidation individuelle",
-          "hours": 1.25,
-          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
-          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
@@ -710,7 +721,9 @@
         }
       ],
       "postureHours": 10.0,
-      "sessionHours": 45.0
+      "sessionHours": 45.0,
+      "displayDuration": "45 h",
+      "individualInterview": true
     },
     {
       "slug": "perfectionnement-formateur",
@@ -737,7 +750,7 @@
       "hoursSplit": [
         14,
         7.0,
-        1.25
+        0.75
       ],
       "modules": [
         {
@@ -819,10 +832,10 @@
         },
         {
           "key": "individuel",
-          "title": "Positionnement préalable et consolidation individuelle",
-          "hours": 1.25,
-          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
-          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
@@ -855,7 +868,9 @@
         }
       ],
       "postureHours": 7.0,
-      "sessionHours": 21.0
+      "sessionHours": 21.0,
+      "displayDuration": "21 h",
+      "individualInterview": true
     },
     {
       "slug": "decouverte-formateur",
@@ -876,42 +891,46 @@
         "Micro-formation et analyse réflexive"
       ],
       "hoursSplit": [
-        3.5,
-        7,
+        5.5,
+        1.5,
         0
       ],
       "modules": [
         {
           "key": "role",
           "title": "Posture, limites et métier du formateur",
-          "hours": 1.5,
+          "hours": 2,
           "summary": "Le formateur facilite l’apprentissage et vérifie les acquis. L’expertise métier ne garantit pas la pédagogie ; certaines activités exigent des qualifications spécifiques.",
           "activity": "Identifiez ce que vous pouvez accepter et les informations à vérifier."
         },
         {
           "key": "adultes",
           "title": "Apprendre à l’âge adulte",
-          "hours": 1,
+          "hours": 1.5,
           "summary": "Un adulte arrive avec des acquis, des attentes et des contraintes. L’expérience antérieure peut faciliter ou gêner un nouvel apprentissage. Partir du problème réel, puis expliciter ce que l’apprenant doit pouvoir faire.",
           "activity": "Préparez deux activités pour atteindre le même objectif, en tenant compte des acquis différents."
         },
         {
           "key": "pratique",
           "title": "Micro-formation et analyse réflexive",
-          "hours": 1,
+          "hours": 2,
           "summary": "La pratique avec retour permet de vérifier le transfert. Le feedback doit porter sur des actions observables, et le second essai documenter l’ajustement.",
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
           "key": "coaching",
-          "title": "Posture professionnelle collective : objectifs et ressources",
-          "hours": 7,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "title": "Posture professionnelle appliquée à l’atelier",
+          "hours": 1.5,
+          "summary": "Identifier mes motivations, mes ressources et ma place dans le rôle de formateur.",
+          "activity": "Choisir une première situation de transmission et définir un objectif réaliste."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 1190
+      "intraPrice": 1190,
+      "sessionHours": 7.0,
+      "displayDuration": "7 h",
+      "individualInterview": false,
+      "postureHours": 1.5
     },
     {
       "slug": "vulgarisation",
@@ -932,42 +951,46 @@
         "Micro-formation et analyse réflexive"
       ],
       "hoursSplit": [
-        7,
-        7,
+        11,
+        3,
         0
       ],
       "modules": [
         {
           "key": "vulgarisation",
           "title": "Vulgariser sans déformer",
-          "hours": 3,
+          "hours": 4,
           "summary": "Une analogie rend un concept accessible mais ne remplace pas sa définition. Le contre-exemple et l’explication des limites préviennent une fausse compréhension.",
           "activity": "Proposez une analogie plus adaptée, ses limites et une question de transfert."
         },
         {
           "key": "supports",
           "title": "Concevoir des supports utiles et accessibles",
-          "hours": 2,
+          "hours": 3,
           "summary": "Un support sert une action, pas la récitation. Hiérarchiser l’information, rapprocher texte et illustration, limiter le jargon, prévoir contrastes suffisants et alternatives textuelles.",
           "activity": "Redessinez la page en une fiche et une activité."
         },
         {
           "key": "pratique",
           "title": "Micro-formation et analyse réflexive",
-          "hours": 2,
+          "hours": 4,
           "summary": "La pratique avec retour permet de vérifier le transfert. Le feedback doit porter sur des actions observables, et le second essai documenter l’ajustement.",
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
           "key": "coaching",
-          "title": "Posture professionnelle collective : objectifs et ressources",
-          "hours": 7,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "title": "Posture professionnelle appliquée à l’atelier",
+          "hours": 3,
+          "summary": "Identifier les automatismes de communication et adapter sa posture aux besoins de l’apprenant.",
+          "activity": "Expérimenter une reformulation, accueillir un malentendu et ajuster son explication."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 1190
+      "intraPrice": 1190,
+      "sessionHours": 14,
+      "displayDuration": "14 h",
+      "individualInterview": false,
+      "postureHours": 3
     },
     {
       "slug": "attention-groupe",
@@ -988,42 +1011,46 @@
         "Micro-formation et analyse réflexive"
       ],
       "hoursSplit": [
-        7,
-        7,
+        11,
+        3,
         0
       ],
       "modules": [
         {
           "key": "attention",
           "title": "Maintenir l’engagement et repérer le décrochage",
-          "hours": 3,
+          "hours": 4,
           "summary": "Attention et engagement varient selon le contexte. Éviter les recettes universelles : observer des indices et ajuster. Une participation discrète peut être active.",
           "activity": "Transformez le passage en une alternance apport/activité/feedback."
         },
         {
           "key": "memoire",
           "title": "Attention, compréhension et mémorisation",
-          "hours": 2,
+          "hours": 3,
           "summary": "La mémoire de travail est limitée ; les connaissances durables se construisent notamment par la pratique, la récupération active et des rappels espacés. Ne pas confondre familiarité et maîtrise.",
           "activity": "Concevez une vérification immédiate puis un rappel différé."
         },
         {
           "key": "pratique",
           "title": "Micro-formation et analyse réflexive",
-          "hours": 2,
+          "hours": 4,
           "summary": "La pratique avec retour permet de vérifier le transfert. Le feedback doit porter sur des actions observables, et le second essai documenter l’ajustement.",
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
           "key": "coaching",
-          "title": "Posture professionnelle collective : objectifs et ressources",
-          "hours": 7,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "title": "Posture professionnelle appliquée à l’atelier",
+          "hours": 3,
+          "summary": "Repérer ses réactions face au silence ou au décrochage ; mobiliser une réponse professionnelle.",
+          "activity": "Analyser une interaction et tester une posture qui favorise la participation."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 1190
+      "intraPrice": 1190,
+      "sessionHours": 14,
+      "displayDuration": "14 h",
+      "individualInterview": false,
+      "postureHours": 3
     },
     {
       "slug": "situations-difficiles",
@@ -1044,106 +1071,84 @@
         "Micro-formation et analyse réflexive"
       ],
       "hoursSplit": [
-        7,
-        7.5,
-        1.25
+        10.5,
+        3.5,
+        0.75
       ],
       "modules": [
         {
           "key": "groupe",
           "title": "Gestion de groupe et cadre relationnel",
-          "hours": 2,
+          "hours": 3,
           "summary": "Le cadre doit être explicite, respectueux et accessible. Une difficulté de groupe ne se résume pas à un défaut de personnalité. Décrire le comportement avant d’interpréter.",
           "activity": "Formulez une intervention puis une activité qui redistribue les échanges."
         },
         {
           "key": "conflit",
           "title": "Réguler les situations difficiles",
-          "hours": 3,
+          "hours": 4,
           "summary": "Distinguer désaccord, difficulté d’apprentissage et comportement perturbateur. Écouter sans valider une attaque ; préserver la sécurité et le cadre.",
           "activity": "Jouez une réponse calme et une restitution factuelle."
         },
         {
           "key": "pratique",
           "title": "Micro-formation et analyse réflexive",
-          "hours": 2,
+          "hours": 3.5,
           "summary": "La pratique avec retour permet de vérifier le transfert. Le feedback doit porter sur des actions observables, et le second essai documenter l’ajustement.",
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
           "key": "posture-1",
-          "title": "Identifier les situations qui me déstabilisent",
+          "title": "Identifier les situations déstabilisantes et comprendre mes réactions",
           "hours": 1,
-          "summary": "Identifier et prioriser les situations sensibles.",
-          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
-        },
-        {
-          "key": "posture-2",
-          "title": "Comprendre mes réactions face aux tensions",
-          "hours": 1.5,
-          "summary": "Observer mes réactions, comprendre les mécanismes et conséquences.",
-          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+          "summary": "Identifier les situations sensibles, observer ses réactions et leurs conséquences.",
+          "activity": "Analyser une situation professionnelle concrète."
         },
         {
           "key": "posture-3",
           "title": "Prendre du recul et mobiliser mes ressources",
-          "hours": 1.5,
+          "hours": 1,
           "summary": "Distinguer faits et interprétations, ressources et réponses possibles.",
-          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+          "activity": "Distinguer faits et interprétations, identifier une réponse possible."
         },
         {
           "key": "posture-4",
-          "title": "Atelier coanimé : analyser et expérimenter la relation",
-          "hours": 2,
-          "summary": "Jeu de rôle, débriefing pédagogique et posture, deuxième expérimentation.",
-          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
-        },
-        {
-          "key": "posture-5",
-          "title": "Construire mes réponses et mon plan de progression",
+          "title": "Atelier coanimé : expérimenter une réponse et construire son plan de progression",
           "hours": 1.5,
-          "summary": "Évolution, priorité et actions concrètes.",
-          "activity": "Réflexion guidée, mise en situation ou plan d’action selon la séquence."
+          "summary": "Jeu de rôle et double débriefing ; choisir une action concrète de progression.",
+          "activity": "Tester une réponse, recueillir un retour puis ajuster son plan."
         },
         {
           "key": "individuel",
-          "title": "Positionnement préalable et consolidation individuelle",
-          "hours": 1.25,
-          "summary": "30 min avant et 45 min après la formation ; entretiens confidentiels, objectifs et transfert.",
-          "activity": "Définir un objectif professionnel et le vérifier après la mise en pratique."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
       "intraPrice": 1190,
       "postureProgram": [
         {
-          "title": "Identifier les situations qui me déstabilisent",
+          "title": "Identifier les situations déstabilisantes et comprendre mes réactions",
           "hours": 1,
-          "summary": "Identifier et prioriser les situations sensibles."
-        },
-        {
-          "title": "Comprendre mes réactions face aux tensions",
-          "hours": 1.5,
-          "summary": "Observer mes réactions, comprendre les mécanismes et conséquences."
+          "summary": "Identifier les situations sensibles, observer ses réactions et leurs conséquences."
         },
         {
           "title": "Prendre du recul et mobiliser mes ressources",
-          "hours": 1.5,
+          "hours": 1,
           "summary": "Distinguer faits et interprétations, ressources et réponses possibles."
         },
         {
-          "title": "Atelier coanimé : analyser et expérimenter la relation",
-          "hours": 2,
-          "summary": "Jeu de rôle, débriefing pédagogique et posture, deuxième expérimentation."
-        },
-        {
-          "title": "Construire mes réponses et mon plan de progression",
+          "title": "Atelier coanimé : expérimenter une réponse et construire son plan de progression",
           "hours": 1.5,
-          "summary": "Évolution, priorité et actions concrètes."
+          "summary": "Jeu de rôle et double débriefing ; choisir une action concrète de progression."
         }
       ],
-      "postureHours": 7.5,
-      "sessionHours": 14.5
+      "postureHours": 3.5,
+      "sessionHours": 14.0,
+      "displayDuration": "14 h",
+      "individualInterview": true
     },
     {
       "slug": "formation-visio",
@@ -1164,42 +1169,46 @@
         "Micro-formation et analyse réflexive"
       ],
       "hoursSplit": [
-        7,
-        7,
+        11,
+        3,
         0
       ],
       "modules": [
         {
           "key": "visio",
           "title": "Scénariser une classe virtuelle",
-          "hours": 4,
+          "hours": 5,
           "summary": "La distance exige des consignes visibles, une cadence d’interaction et un plan de secours. L’absence de caméra ne prouve pas l’absence d’engagement.",
           "activity": "Adaptez une activité de débat et une évaluation."
         },
         {
           "key": "scenario",
           "title": "Construire une progression pédagogique",
-          "hours": 1,
+          "hours": 2,
           "summary": "L’alignement relie objectifs, activités et preuves. Une progression va des prérequis à la pratique autonome. La durée dépend des essais, du feedback et de l’hétérogénéité.",
           "activity": "Rédigez un déroulé minuté avec évaluation et marge."
         },
         {
           "key": "pratique",
           "title": "Micro-formation et analyse réflexive",
-          "hours": 2,
+          "hours": 4,
           "summary": "La pratique avec retour permet de vérifier le transfert. Le feedback doit porter sur des actions observables, et le second essai documenter l’ajustement.",
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
           "key": "coaching",
-          "title": "Posture professionnelle collective : objectifs et ressources",
-          "hours": 7,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "title": "Posture professionnelle appliquée à l’atelier",
+          "hours": 3,
+          "summary": "Adapter son positionnement relationnel en classe virtuelle, gérer les imprévus et les signaux limités.",
+          "activity": "Expérimenter une prise de contact et un ajustement face à un groupe peu participatif."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 1400
+      "intraPrice": 1400,
+      "sessionHours": 14,
+      "displayDuration": "14 h",
+      "individualInterview": false,
+      "postureHours": 3
     },
     {
       "slug": "supports-pedagogiques",
@@ -1220,42 +1229,46 @@
         "Micro-formation et analyse réflexive"
       ],
       "hoursSplit": [
-        7,
-        7,
+        11,
+        3,
         0
       ],
       "modules": [
         {
           "key": "supports",
           "title": "Concevoir des supports utiles et accessibles",
-          "hours": 3,
+          "hours": 4,
           "summary": "Un support sert une action, pas la récitation. Hiérarchiser l’information, rapprocher texte et illustration, limiter le jargon, prévoir contrastes suffisants et alternatives textuelles.",
           "activity": "Redessinez la page en une fiche et une activité."
         },
         {
           "key": "objectifs",
           "title": "Analyser le besoin et définir les objectifs",
-          "hours": 2,
+          "hours": 3,
           "summary": "Un objectif distingue le résultat attendu de l’activité proposée. Une compétence est observable dans une situation, avec des critères et éventuellement des conditions.",
           "activity": "Transformez cette demande en deux objectifs observables."
         },
         {
           "key": "pratique",
           "title": "Micro-formation et analyse réflexive",
-          "hours": 2,
+          "hours": 4,
           "summary": "La pratique avec retour permet de vérifier le transfert. Le feedback doit porter sur des actions observables, et le second essai documenter l’ajustement.",
           "activity": "Animez deux versions d’une séquence avec un ajustement ciblé."
         },
         {
           "key": "coaching",
-          "title": "Posture professionnelle collective : objectifs et ressources",
-          "hours": 7,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "title": "Posture professionnelle appliquée à l’atelier",
+          "hours": 3,
+          "summary": "Prendre du recul sur ses habitudes de présentation et identifier les ressources pour simplifier un message.",
+          "activity": "Recevoir un retour sur un support sans jugement personnel et choisir une amélioration."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 1400
+      "intraPrice": 1400,
+      "sessionHours": 14,
+      "displayDuration": "14 h",
+      "individualInterview": false,
+      "postureHours": 3
     },
     {
       "slug": "ia-formation",
@@ -1276,42 +1289,46 @@
         "Évaluer les acquis et donner du feedback"
       ],
       "hoursSplit": [
-        7,
-        7,
+        11,
+        3,
         0
       ],
       "modules": [
         {
           "key": "ia",
           "title": "Utiliser l’IA pour préparer une formation",
-          "hours": 3,
+          "hours": 5,
           "summary": "Une IA générative peut proposer un plan, des exemples et des questions, mais peut inventer des informations. Le formateur reste responsable de la validation.",
           "activity": "Réécrivez la consigne et vérifiez les réponses avant réutilisation."
         },
         {
           "key": "supports",
           "title": "Concevoir des supports utiles et accessibles",
-          "hours": 2,
+          "hours": 3,
           "summary": "Un support sert une action, pas la récitation. Hiérarchiser l’information, rapprocher texte et illustration, limiter le jargon, prévoir contrastes suffisants et alternatives textuelles.",
           "activity": "Redessinez la page en une fiche et une activité."
         },
         {
           "key": "evaluation",
           "title": "Évaluer les acquis et donner du feedback",
-          "hours": 2,
+          "hours": 3,
           "summary": "Le positionnement renseigne les acquis de départ ; le formatif guide la progression ; l’évaluation finale vérifie l’objectif. La satisfaction n’est pas une preuve de compétence.",
           "activity": "Construisez une grille de quatre critères et un exercice de reprise."
         },
         {
           "key": "coaching",
-          "title": "Posture professionnelle collective : objectifs et ressources",
-          "hours": 7,
-          "summary": "Le coaching professionnel vise un objectif choisi et la mobilisation des ressources. Il ne diagnostique pas les troubles psychologiques. Le partage personnel demeure volontaire.",
-          "activity": "En binômes, formulez un objectif, une ressource disponible et une action testable ; partage facultatif."
+          "title": "Posture professionnelle appliquée à l’atelier",
+          "hours": 3,
+          "summary": "Développer une posture responsable face à l’IA, ses limites et ses propres habitudes professionnelles.",
+          "activity": "Identifier une situation où l’IA aide la pédagogie et les décisions qui doivent rester humaines."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 1560
+      "intraPrice": 1560,
+      "sessionHours": 14,
+      "displayDuration": "14 h",
+      "individualInterview": false,
+      "postureHours": 3
     },
     {
       "slug": "remediation-pedagogique",
@@ -1328,7 +1345,7 @@
       "hoursSplit": [
         7,
         0,
-        2
+        0.75
       ],
       "program": [
         "Analyser ses pratiques et ses écarts",
@@ -1360,14 +1377,17 @@
         },
         {
           "key": "individuel",
-          "title": "Entretien individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 2360
+      "intraPrice": 2360,
+      "sessionHours": 7,
+      "displayDuration": "7 h",
+      "individualInterview": true
     },
     {
       "slug": "formateur-btp",
@@ -1384,7 +1404,7 @@
       "hoursSplit": [
         21,
         5,
-        2
+        0.75
       ],
       "program": [
         "Analyser le besoin et définir les objectifs",
@@ -1447,14 +1467,17 @@
         },
         {
           "key": "individuel",
-          "title": "Entretien individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 5560
+      "intraPrice": 5560,
+      "sessionHours": 26,
+      "displayDuration": "26 h",
+      "individualInterview": true
     },
     {
       "slug": "formateur-industrie",
@@ -1471,7 +1494,7 @@
       "hoursSplit": [
         21,
         5,
-        2
+        0.75
       ],
       "program": [
         "Analyser le besoin et définir les objectifs",
@@ -1534,14 +1557,17 @@
         },
         {
           "key": "individuel",
-          "title": "Entretien individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 5560
+      "intraPrice": 5560,
+      "sessionHours": 26,
+      "displayDuration": "26 h",
+      "individualInterview": true
     },
     {
       "slug": "formateur-prevention",
@@ -1558,7 +1584,7 @@
       "hoursSplit": [
         21,
         5,
-        2
+        0.75
       ],
       "program": [
         "Analyser le besoin et définir les objectifs",
@@ -1621,14 +1647,17 @@
         },
         {
           "key": "individuel",
-          "title": "Entretien individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 5560
+      "intraPrice": 5560,
+      "sessionHours": 26,
+      "displayDuration": "26 h",
+      "individualInterview": true
     },
     {
       "slug": "formateur-immobilier",
@@ -1645,7 +1674,7 @@
       "hoursSplit": [
         21,
         5,
-        2
+        0.75
       ],
       "program": [
         "Analyser le besoin et définir les objectifs",
@@ -1708,14 +1737,17 @@
         },
         {
           "key": "individuel",
-          "title": "Entretien individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 5560
+      "intraPrice": 5560,
+      "sessionHours": 26,
+      "displayDuration": "26 h",
+      "individualInterview": true
     },
     {
       "slug": "formateur-numerique",
@@ -1732,7 +1764,7 @@
       "hoursSplit": [
         21,
         5,
-        2
+        0.75
       ],
       "program": [
         "Analyser le besoin et définir les objectifs",
@@ -1795,14 +1827,17 @@
         },
         {
           "key": "individuel",
-          "title": "Entretien individuel : accompagner le transfert",
-          "hours": 2,
-          "summary": "L’entretien privé part de la demande du participant. Il vise l’autonomie, le choix et la mise en action. Aucun récit intime ne doit être exigé pour suivre une formation.",
-          "activity": "Construire un plan d’action avec l’intervenante ; tester une formulation en simulation."
+          "title": "Entretien individuel de suivi après la formation",
+          "hours": 0.75,
+          "summary": "Échange personnalisé consacré au bilan, aux attentes et aux premières actions de progression. Un contact de positionnement peut précéder la formation selon le besoin.",
+          "activity": "Définir une action prioritaire et un indicateur de progression."
         }
       ],
       "modality": "Présentiel",
-      "intraPrice": 5560
+      "intraPrice": 5560,
+      "sessionHours": 26,
+      "displayDuration": "26 h",
+      "individualInterview": true
     }
   ],
   "founder": {
@@ -1810,5 +1845,5 @@
     "photo": ""
   },
   "indexEditorial": true,
-  "refonteVersion": "2027-v1"
+  "refonteVersion": "2027-equilibrage-ateliers"
 }
